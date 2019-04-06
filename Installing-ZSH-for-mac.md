@@ -17,5 +17,8 @@ To set zsh to default:
 
 `chsh -s $(which zsh)`
 
+### Cheatsheet for ZSH:
+https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet
+
 Reference:
 https://sourabhbajaj.com/mac-setup/iTerm/zsh.html
